@@ -8,14 +8,14 @@ Nessa atividade,vamos evoluir o projeto para que a home-page funcione bem tanto 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Thiago Lutes de Castro
+- Matricula: 909420
+- Proposta de projeto escolhida: Temas e Conteúdos Associados
+- Breve descrição sobre seu projeto: Plataforma web para visualização de conteúdos de programação, incluindo cursos e vídeos organizados.
 
 ## Print da versão responsiva com CSS puro [DESKTOP]
 
-<<  COLOQUE A IMAGEM AQUI >>
+![home-page](./public/imagens/home-page.png)
 
 ## Print da versão responsiva com CSS puro [MOBILE] (*)
 
